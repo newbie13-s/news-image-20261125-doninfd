@@ -1,1 +1,198 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJSZW5kZXJlciBmb3IgdGhlIG1ha2UuZnVuIGNvbXBldGl0aW9uIG5ld3MtaW1hZ2UtMjAyNjExMjUuCgpUYXNrOiAiU3VtIHVwIDI1IE5vdmVtYmVyJ3Mgd29ybGQgbmV3cyBpbiBvbmUgaW1hZ2UuIgpUaGlzIHNjcmlwdCBkcmF3cyBhIHNpbmdsZSAxMDI0eDEwMjQgYnJvYWRzaGVldC1zdHlsZSBmcm9udCBwYWdlIHRoYXQgc3Vtcwp1cCB0aGUgd29ybGQgbmV3cyBvZiBXZWRuZXNkYXkgMjUgTm92ZW1iZXIgMjAyNiBpbiBvbmUgaW1hZ2U6IG9uZSBoZXJvCnN0b3J5IChBc2lhJ3MgdGVjaCBzdG9ja3MgcGx1bmdlIG9uIEFJIGRvdWJ0cyksIHR3byBzZWNvbmRhcnkgc3RvcmllcwoodGhlIHdpZGVuaW5nIEd1bGYgY3Jpc2lzOyBQYWtpc3RhbidzIGZpcnN0IGFzdHJvbmF1dCksIHRocmVlIG1pbmkKc3RvcmllcyAoU3VkYW4sIEluZG9uZXNpYSwgdGhlIFBhY2lmaWMpIGFuZCBhIGZvb3RlciB3aXJlIG9mIHRocmVlIG1vcmUuCgpFdmVyeSBmYWN0IGJlbG93IHdhcyB2ZXJpZmllZCBhZ2FpbnN0IGF0IGxlYXN0IHR3byBpbmRlcGVuZGVudCBzb3VyY2VzCmR1cmluZyB0aGUgcmVzZWFyY2ggZm9yIHRoaXMgZW50cnkgKGhlYWRsaW5lcyBhbmQgZmlndXJlcyB1c2VkIHZlcmJhdGltCmluIHRoZSBwYW5lbHMpLiBQSUwgaXMgdXNlZCBvbmx5IGF0IGJ1aWxkIHRpbWU7IHRoZSBzaGlwcGVkIGVudHJ5CnByb2dyYW0gKG1haW4ucHkpIGlzIHN0YW5kYXJkLWxpYnJhcnkgb25seSBhbmQgZW1iZWRzIHRoZSBQTkcuCiIiIgoKZnJvbSBQSUwgaW1wb3J0IEltYWdlLCBJbWFnZURyYXcsIEltYWdlRm9udAoKVyA9IEggPSAxMDI0ClBBUEVSID0gKDI0NywgMjQzLCAyMzQpCklOSyA9ICgxOCwgMjIsIDI4KQpNVVRFRCA9ICg5MiwgOTYsIDEwNCkKUkVEID0gKDE3OCwgMzAsIDM4KQpHUkVFTiA9ICgxNiwgMTEwLCA2MikKTkFWWSA9ICgxMywgMjcsIDQ4KQpPUkFOR0UgPSAoMTk2LCA4NCwgMTApClRFQUwgPSAoOCwgOTIsIDEwNCkKV0hJVEUgPSAoMjUwLCAyNTAsIDI0NykKCkZPTlRfRElSID0gIi91c3Ivc2hhcmUvZm9udHMvdHJ1ZXR5cGUvZGVqYXZ1LyIKCgpkZWYgZm9udChuYW1lLCBzaXplKToKICAgIHJldHVybiBJbWFnZUZvbnQudHJ1ZXR5cGUoRk9OVF9ESVIgKyBuYW1lLCBzaXplKQoKCmRlZiBib2xkKHNpemUpOgogICAgcmV0dXJuIGZvbnQoIkRlamFWdVNhbnMtQm9sZC50dGYiLCBzaXplKQoKCmRlZiByZWd1bGFyKHNpemUpOgogICAgcmV0dXJuIGZvbnQoIkRlamFWdVNhbnMudHRmIiwgc2l6ZSkKCgpkZWYgc2VyaWZfYm9sZChzaXplKToKICAgIHJldHVybiBmb250KCJEZWphVnVTZXJpZi1Cb2xkLnR0ZiIsIHNpemUpCgoKZGVmIGZpdChkcmF3LCB0ZXh0LCBzdGFydF9zaXplLCBtYXhfd2lkdGgsIG1ha2U9Ym9sZCk6CiAgICAiIiJTaHJpbmsgYSBvbmUtbGluZSBmb250IHVudGlsIHRoZSB0ZXh0IGZpdHMgbWF4X3dpZHRoLiIiIgogICAgc2l6ZSA9IHN0YXJ0X3NpemUKICAgIHdoaWxlIHNpemUgPiAxMCBhbmQgZHJhdy50ZXh0bGVuZ3RoKHRleHQsIGZvbnQ9bWFrZShzaXplKSkgPiBtYXhfd2lkdGg6CiAgICAgICAgc2l6ZSAtPSAxCiAgICByZXR1cm4gbWFrZShzaXplKQoKCmRlZiB3cmFwKGRyYXcsIHRleHQsIGZudCwgbWF4X3dpZHRoKToKICAgICIiIkdyZWVkeSB3b3JkIHdyYXAgcmV0dXJuaW5nIGEgbGlzdCBvZiBsaW5lcyB0aGF0IGZpdCBtYXhfd2lkdGguIiIiCiAgICBsaW5lcywgY3VycmVudCA9IFtdLCAiIgogICAgZm9yIHdvcmQgaW4gdGV4dC5zcGxpdCgpOgogICAgICAgIHRyaWFsID0gd29yZCBpZiBub3QgY3VycmVudCBlbHNlIGN1cnJlbnQgKyAiICIgKyB3b3JkCiAgICAgICAgaWYgZHJhdy50ZXh0bGVuZ3RoKHRyaWFsLCBmb250PWZudCkgPD0gbWF4X3dpZHRoOgogICAgICAgICAgICBjdXJyZW50ID0gdHJpYWwKICAgICAgICBlbHNlOgogICAgICAgICAgICBsaW5lcy5hcHBlbmQoY3VycmVudCkKICAgICAgICAgICAgY3VycmVudCA9IHdvcmQKICAgIGlmIGN1cnJlbnQ6CiAgICAgICAgbGluZXMuYXBwZW5kKGN1cnJlbnQpCiAgICByZXR1cm4gbGluZXMKCgpkZWYgdGV4dF9ibG9jayhkcmF3LCB4eSwgdGV4dCwgZm50LCBmaWxsLCBtYXhfd2lkdGgsIGxlYWRpbmc9MS4xOCk6CiAgICAiIiJEcmF3IHdyYXBwZWQgdGV4dDsgcmV0dXJuIHRoZSB5IGp1c3QgYmVsb3cgdGhlIGxhc3QgbGluZS4iIiIKICAgIHgsIHkgPSB4eQogICAgbGluZXMgPSB3cmFwKGRyYXcsIHRleHQsIGZudCwgbWF4X3dpZHRoKQogICAgc3RlcCA9IGludChmbnQuc2l6ZSAqIGxlYWRpbmcpCiAgICBmb3IgbGluZSBpbiBsaW5lczoKICAgICAgICBkcmF3LnRleHQoKHgsIHkpLCBsaW5lLCBmb250PWZudCwgZmlsbD1maWxsKQogICAgICAgIHkgKz0gc3RlcAogICAgcmV0dXJuIHkKCgpkZWYgY2hpcChkcmF3LCB4eSwgbGFiZWwsIHZhbHVlKToKICAgICIiIkEgc3RhdCBjaGlwIG9uIHRoZSBoZXJvIHBhbmVsOiB0aW55IGxhYmVsIGFib3ZlIGEgYmlnIHJlZCBmaWd1cmUuIiIiCiAgICB4LCB5ID0geHkKICAgIGRyYXcucm91bmRlZF9yZWN0YW5nbGUoW3gsIHksIHggKyAyMDAsIHkgKyA4NF0sIHJhZGl1cz0xMCwgZmlsbD0oMjQsIDQ0LCA3NCkpCiAgICBkcmF3LnRleHQoKHggKyAxNCwgeSArIDkpLCBsYWJlbCwgZm9udD1ib2xkKDE5KSwgZmlsbD0oMTcwLCAxOTAsIDIxNCkpCiAgICBkcmF3LnRleHQoKHggKyAxNCwgeSArIDMzKSwgdmFsdWUsIGZvbnQ9Ym9sZCgzNCksIGZpbGw9KDI1NSwgMTIwLCAxMjApKQogICAgcmV0dXJuIHggKyAyMTIKCgpkZWYgZHJhd19jaGFydChkcmF3LCBib3gpOgogICAgIiIiQSBqYWdnZWQgZmFsbGluZyBpbmRleCBsaW5lIGZvciB0aGUgaGVybyBwYW5lbC4iIiIKICAgIHgwLCB5MCwgeDEsIHkxID0gYm94CiAgICBmb3IgaSBpbiByYW5nZSgxLCA0KToKICAgICAgICBneSA9IHkwICsgKHkxIC0geTApICogaSAvLyA0CiAgICAgICAgZHJhdy5saW5lKFt4MCwgZ3ksIHgxLCBneV0sIGZpbGw9KDUyLCA3NCwgMTA0KSwgd2lkdGg9MSkKICAgIHB0cyA9IFsKICAgICAgICAoMC4wMCwgMC4yOCksICgwLjEwLCAwLjIwKSwgKDAuMjAsIDAuMzIpLCAoMC4zMCwgMC4yNSksCiAgICAgICAgKDAuNDIsIDAuNDIpLCAoMC41NCwgMC4zNyksICgwLjY2LCAwLjU2KSwgKDAuNzgsIDAuNjUpLAogICAgICAgICgwLjg4LCAwLjc5KSwgKDEuMDAsIDAuODgpLAogICAgXQogICAgY29vcmRzID0gWyh4MCArICh4MSAtIHgwKSAqIGZ4LCB5MCArICh5MSAtIHkwKSAqIGZ5KSBmb3IgZngsIGZ5IGluIHB0c10KICAgIGRyYXcubGluZShjb29yZHMsIGZpbGw9KDI1NSwgOTIsIDkyKSwgd2lkdGg9Nywgam9pbnQ9ImN1cnZlIikKICAgIGZvciBjeCwgY3kgaW4gKGNvb3Jkc1swXSwgY29vcmRzWy0xXSk6CiAgICAgICAgciA9IDEwCiAgICAgICAgZHJhdy5lbGxpcHNlKFtjeCAtIHIsIGN5IC0gciwgY3ggKyByLCBjeSArIHJdLCBmaWxsPSgyNTUsIDkyLCA5MikpCgoKZGVmIHBhbmVsKGRyYXcsIHgsIHRvcCwgd2lkdGgsIGJvdHRvbSwgaGVhZGVyLCBoZWFkbGluZSwgYm9keSwgY29sb3VyLCB0YWcpOgogICAgIiIiT25lIHNlY29uZGFyeS1zdG9yeSBwYW5lbCB3aXRoIGEgY29sb3VyZWQgaGVhZGVyIGJhbmQuIiIiCiAgICBkcmF3LnJlY3RhbmdsZShbeCwgdG9wLCB4ICsgd2lkdGgsIGJvdHRvbV0sIG91dGxpbmU9SU5LLCB3aWR0aD0yKQogICAgZHJhdy5yZWN0YW5nbGUoW3gsIHRvcCwgeCArIHdpZHRoLCB0b3AgKyA0Nl0sIGZpbGw9Y29sb3VyKQogICAgaGYgPSBmaXQoZHJhdywgaGVhZGVyLCAyNSwgd2lkdGggLSAzMCkKICAgIGRyYXcudGV4dCgoeCArIDE2LCB0b3AgKyAxMCksIGhlYWRlciwgZm9udD1oZiwgZmlsbD1XSElURSkKICAgIHkgPSB0ZXh0X2Jsb2NrKGRyYXcsICh4ICsgMTYsIHRvcCArIDYwKSwgaGVhZGxpbmUsIGJvbGQoMjMpLCBJTkssIHdpZHRoIC0gMzIpCiAgICB0ZXh0X2Jsb2NrKGRyYXcsICh4ICsgMTYsIHkgKyA2KSwgYm9keSwgcmVndWxhcigyMSksIE1VVEVELCB3aWR0aCAtIDMyKQogICAgdGYgPSBmaXQoZHJhdywgdGFnLCAxNywgd2lkdGggLSAzMikKICAgIGRyYXcudGV4dCgoeCArIDE2LCBib3R0b20gLSAzMiksIHRhZywgZm9udD10ZiwgZmlsbD1jb2xvdXIpCgoKZGVmIG1haW4oKToKICAgIGltZyA9IEltYWdlLm5ldygiUkdCIiwgKFcsIEgpLCBQQVBFUikKICAgIGQgPSBJbWFnZURyYXcuRHJhdyhpbWcpCiAgICBtYXJnaW4gPSA0NAogICAgcmlnaHQgPSBXIC0gbWFyZ2luCiAgICB3aWR0aCA9IHJpZ2h0IC0gbWFyZ2luCgogICAgIyAtLS0tLS0tLS0tIG1hc3RoZWFkIC0tLS0tLS0tLS0KICAgIGQudGV4dCgobWFyZ2luLCAyOCksICJUSEUgV09STEQgSU4gT05FIFBJQ1RVUkUiLCBmb250PWJvbGQoMjUpLCBmaWxsPVJFRCkKICAgIGQudGV4dCgocmlnaHQgLSBkLnRleHRsZW5ndGgoIldFRE5FU0RBWSIsIGZvbnQ9Ym9sZCgyNSkpLCAyOCksCiAgICAgICAgICAgIldFRE5FU0RBWSIsIGZvbnQ9Ym9sZCgyNSksIGZpbGw9TVVURUQpCiAgICBkLmxpbmUoW21hcmdpbiwgNzAsIHJpZ2h0LCA3MF0sIGZpbGw9SU5LLCB3aWR0aD00KQogICAgZGF0ZV9mID0gZml0KGQsICIyNSBOT1ZFTUJFUiAyMDI2IiwgODQsIHdpZHRoLCBtYWtlPXNlcmlmX2JvbGQpCiAgICBkLnRleHQoKG1hcmdpbiwgODQpLCAiMjUgTk9WRU1CRVIgMjAyNiIsIGZvbnQ9ZGF0ZV9mLCBmaWxsPUlOSykKICAgIGQudGV4dCgobWFyZ2luLCAxODApLAogICAgICAgICAgICJUaGUgZGF5J3Mgd29ybGQgbmV3cywgc3VtbWVkIHVwIGluIG9uZSBpbWFnZSIsCiAgICAgICAgICAgZm9udD1yZWd1bGFyKDI3KSwgZmlsbD1NVVRFRCkKICAgIGQubGluZShbbWFyZ2luLCAyMjQsIHJpZ2h0LCAyMjRdLCBmaWxsPUlOSywgd2lkdGg9MikKCiAgICAjIC0tLS0tLS0tLS0gaGVybzogQXNpYSB0ZWNoIHBsdW5nZSAtLS0tLS0tLS0tCiAgICBkLnJlY3RhbmdsZShbbWFyZ2luLCAyNDAsIHJpZ2h0LCA1MzZdLCBmaWxsPU5BVlkpCiAgICBkLnRleHQoKG1hcmdpbiArIDI4LCAyNTgpLCAiQVNJQSdTIFRFQ0ggU1RPQ0tTIiwgZm9udD1ib2xkKDQyKSwgZmlsbD1XSElURSkKICAgIGQudGV4dCgobWFyZ2luICsgMjgsIDMwOCksICJQTFVOR0UgT04gQUkgRE9VQlRTIiwgZm9udD1ib2xkKDQyKSwKICAgICAgICAgICBmaWxsPSgyNTUsIDEyMCwgMTIwKSkKICAgIGRyYXdfY2hhcnQoZCwgW21hcmdpbiArIDYwMCwgMjcyLCByaWdodCAtIDM2LCA0MThdKQogICAgdGV4dF9ibG9jayhkLCAobWFyZ2luICsgMjgsIDM3NiksCiAgICAgICAgICAgICAgICJDaGlwIGdpYW50cyBsZWFkIGEgcmVnaW9uYWwgcm91dCBhcyBpbnZlc3RvcnMgcXVlc3Rpb24gIgogICAgICAgICAgICAgICAidGhlIEFJIHJhbGx5IiwgcmVndWxhcigyMyksICgxOTYsIDIwOCwgMjI0KSwgNDcwKQogICAgY3ggPSBtYXJnaW4gKyAyOAogICAgZm9yIGxhYmVsLCB2YWx1ZSBpbiBbKCJLT1NQSSIsICItNi4yJSIpLCAoIlNBTVNVTkciLCAiLTkuOSUiKSwKICAgICAgICAgICAgICAgICAgICAgICAgICgiU0sgSFlOSVgiLCAiLTExLjElIiksICgiTklLS0VJIiwgIi0yLjglIildOgogICAgICAgIGN4ID0gY2hpcChkLCAoY3gsIDQ0MCksIGxhYmVsLCB2YWx1ZSkKCiAgICAjIC0tLS0tLS0tLS0gRG93IGNvdW50ZXJwb2ludCBzdHJpcCAtLS0tLS0tLS0tCiAgICBkLnJlY3RhbmdsZShbbWFyZ2luLCA1NDgsIHJpZ2h0LCA1OTRdLCBmaWxsPUdSRUVOKQogICAgZG93ID0gIk5FVyBZT1JLOiAgRE9XIENMT1NFUyBBQk9WRSA1MCwwMDAgRk9SIFRIRSBGSVJTVCBUSU1FIgogICAgZC50ZXh0KChtYXJnaW4gKyAyNCwgNTU5KSwgZG93LCBmb250PWZpdChkLCBkb3csIDIzLCB3aWR0aCAtIDQ4KSwgZmlsbD1XSElURSkKCiAgICAjIC0tLS0tLS0tLS0gdHdvIHNlY29uZGFyeSBzdG9yaWVzIC0tLS0tLS0tLS0KICAgIGNvbF93ID0gKHdpZHRoIC0gMjApIC8vIDIKICAgIHBhbmVsKGQsIG1hcmdpbiwgNjA4LCBjb2xfdywgODQ2LCAiR1VMRiBDUklTSVMgV0lERU5TIiwKICAgICAgICAgICJJUkdDIHNheXMgdHdvIHRhbmtlcnMgaGl0IG1pbmVzIGluIEhvcm11eiBhbmQgY2F1Z2h0IGZpcmUiLAogICAgICAgICAgIkhvdXRoaXMgc2F5IHRoZXkgYXR0YWNrZWQgU2F1ZGkgQXJhYmlhJ3MgUmFzIFRhbnVyYSByZWZpbmVyeSIsCiAgICAgICAgICBPUkFOR0UsICJTVFJBSVQgT0YgSE9STVVaIC0gUkFTIFRBTlVSQSIpCiAgICBwYW5lbChkLCBtYXJnaW4gKyBjb2xfdyArIDIwLCA2MDgsIGNvbF93LCA4NDYsICJQQUtJU1RBTidTIEZJUlNUIEFTVFJPTkFVVCIsCiAgICAgICAgICAiU2hlbnpob3UtMjQgZG9ja3Mgd2l0aCBUaWFuZ29uZyAzLjUgaG91cnMgYWZ0ZXIgbGF1bmNoIiwKICAgICAgICAgICJaZWVzaGFuIEFsaSBpcyB0aGUgZmlyc3QgZm9yZWlnbiBhc3Ryb25hdXQgYWJvYXJkIHRoZSBzdGF0aW9uIiwKICAgICAgICAgIFRFQUwsICJUSUFOR09ORyBTVEFUSU9OIC0gTE9XIEVBUlRIIE9SQklUIikKCiAgICAjIC0tLS0tLS0tLS0gdGhyZWUgbWluaSBzdG9yaWVzIC0tLS0tLS0tLS0KICAgIG1pbmlfdyA9ICh3aWR0aCAtIDIgKiAxNikgLy8gMwogICAgbWluaXMgPSBbCiAgICAgICAgKCJTVURBTiIsICJSU0YgZHJvbmUgc3RyaWtlcyBraWxsIDE5IGNpdmlsaWFucyBpbiBEYW1hemluOyAyMCB3b3VuZGVkIiksCiAgICAgICAgKCJJTkRPTkVTSUEiLCAiRmxvb2RlZCBQb25na29yIGdvbGQgbWluZTogMyBib2RpZXMgcmVjb3ZlcmVkLCAiCiAgICAgICAgICAgICAgICAgICAgICAiMjMgbWluZXJzIHN0aWxsIHRyYXBwZWQgMTAwIG0gZG93biIpLAogICAgICAgICgiUEFDSUZJQyIsICJBdXN0cmFsaWEtU29sb21vbiBJc2xhbmRzIHRyZWF0eSBiYXJzIGFueSBmb3JlaWduICIKICAgICAgICAgICAgICAgICAgICAibWlsaXRhcnkgYmFzZSIpLAogICAgXQogICAgZm9yIGksIChoZWFkLCBib2R5KSBpbiBlbnVtZXJhdGUobWluaXMpOgogICAgICAgIG14ID0gbWFyZ2luICsgaSAqIChtaW5pX3cgKyAxNikKICAgICAgICBkLmxpbmUoW214LCA4NjAsIG14ICsgbWluaV93LCA4NjBdLCBmaWxsPUlOSywgd2lkdGg9MykKICAgICAgICBkLnRleHQoKG14LCA4NjgpLCBoZWFkLCBmb250PWJvbGQoMjApLCBmaWxsPVJFRCkKICAgICAgICB0ZXh0X2Jsb2NrKGQsIChteCwgODk2KSwgYm9keSwgcmVndWxhcigxOSksIElOSywgbWluaV93KQoKICAgICMgLS0tLS0tLS0tLSBmb290ZXIgd2lyZSAtLS0tLS0tLS0tCiAgICBkLmxpbmUoW21hcmdpbiwgOTcwLCByaWdodCwgOTcwXSwgZmlsbD1JTkssIHdpZHRoPTIpCiAgICBmb290ZXIgPSAoIkFMU086IFVrcmFpbmUncyBkcm9uZXMgc2V0IHR3byBSb3NuZWZ0IHJlZmluZXJpZXMgYWJsYXplIGluICIKICAgICAgICAgICAgICAiU2FtYXJhICB8ICBQb3BlIExlbyB2b2ljZXMgY29uY2VybiBhcyBDT1AzMSBlbmRzIHdpdGhvdXQgYSAiCiAgICAgICAgICAgICAgImRlYWwgIHwgIFNlbmVnYWwgcmVzdG9yZWQgYXMgQWZyaWNhIEN1cCBvZiBOYXRpb25zIGNoYW1waW9uIikKICAgIHRleHRfYmxvY2soZCwgKG1hcmdpbiwgOTc4KSwgZm9vdGVyLCByZWd1bGFyKDE4KSwgTVVURUQsIHdpZHRoKQoKICAgIGltZy5zYXZlKCJhcnQucG5nIikKICAgIHByaW50KCJ3cm90ZSBhcnQucG5nIiwgaW1nLnNpemUpCgoKaWYgX19uYW1lX18gPT0gIl9fbWFpbl9fIjoKICAgIG1haW4oKQo=
+#!/usr/bin/env python3
+"""Renderer for the make.fun competition news-image-20261125.
+
+Task: "Sum up 25 November's world news in one image."
+This script draws a single 1024x1024 broadsheet-style front page that sums
+up the world news of Wednesday 25 November 2026 in one image: one hero
+story (Asia's tech stocks plunge on AI doubts), two secondary stories
+(the widening Gulf crisis; Pakistan's first astronaut), three mini
+stories (Sudan, Indonesia, the Pacific) and a footer wire of three more.
+
+Every fact below was verified against at least two independent sources
+during the research for this entry (headlines and figures used verbatim
+in the panels). PIL is used only at build time; the shipped entry
+program (main.py) is standard-library only and embeds the PNG.
+"""
+
+from PIL import Image, ImageDraw, ImageFont
+
+W = H = 1024
+PAPER = (247, 243, 234)
+INK = (18, 22, 28)
+MUTED = (92, 96, 104)
+RED = (178, 30, 38)
+GREEN = (16, 110, 62)
+NAVY = (13, 27, 48)
+ORANGE = (196, 84, 10)
+TEAL = (8, 92, 104)
+WHITE = (250, 250, 247)
+
+FONT_DIR = "/usr/share/fonts/truetype/dejavu/"
+
+
+def font(name, size):
+    return ImageFont.truetype(FONT_DIR + name, size)
+
+
+def bold(size):
+    return font("DejaVuSans-Bold.ttf", size)
+
+
+def regular(size):
+    return font("DejaVuSans.ttf", size)
+
+
+def serif_bold(size):
+    return font("DejaVuSerif-Bold.ttf", size)
+
+
+def fit(draw, text, start_size, max_width, make=bold):
+    """Shrink a one-line font until the text fits max_width."""
+    size = start_size
+    while size > 10 and draw.textlength(text, font=make(size)) > max_width:
+        size -= 1
+    return make(size)
+
+
+def wrap(draw, text, fnt, max_width):
+    """Greedy word wrap returning a list of lines that fit max_width."""
+    lines, current = [], ""
+    for word in text.split():
+        trial = word if not current else current + " " + word
+        if draw.textlength(trial, font=fnt) <= max_width:
+            current = trial
+        else:
+            lines.append(current)
+            current = word
+    if current:
+        lines.append(current)
+    return lines
+
+
+def text_block(draw, xy, text, fnt, fill, max_width, leading=1.18):
+    """Draw wrapped text; return the y just below the last line."""
+    x, y = xy
+    lines = wrap(draw, text, fnt, max_width)
+    step = int(fnt.size * leading)
+    for line in lines:
+        draw.text((x, y), line, font=fnt, fill=fill)
+        y += step
+    return y
+
+
+def chip(draw, xy, label, value):
+    """A stat chip on the hero panel: tiny label above a big red figure."""
+    x, y = xy
+    draw.rounded_rectangle([x, y, x + 200, y + 84], radius=10, fill=(24, 44, 74))
+    draw.text((x + 14, y + 9), label, font=bold(19), fill=(170, 190, 214))
+    draw.text((x + 14, y + 33), value, font=bold(34), fill=(255, 120, 120))
+    return x + 212
+
+
+def draw_chart(draw, box):
+    """A jagged falling index line for the hero panel."""
+    x0, y0, x1, y1 = box
+    for i in range(1, 4):
+        gy = y0 + (y1 - y0) * i // 4
+        draw.line([x0, gy, x1, gy], fill=(52, 74, 104), width=1)
+    pts = [
+        (0.00, 0.28), (0.10, 0.20), (0.20, 0.32), (0.30, 0.25),
+        (0.42, 0.42), (0.54, 0.37), (0.66, 0.56), (0.78, 0.65),
+        (0.88, 0.79), (1.00, 0.88),
+    ]
+    coords = [(x0 + (x1 - x0) * fx, y0 + (y1 - y0) * fy) for fx, fy in pts]
+    draw.line(coords, fill=(255, 92, 92), width=7, joint="curve")
+    for cx, cy in (coords[0], coords[-1]):
+        r = 10
+        draw.ellipse([cx - r, cy - r, cx + r, cy + r], fill=(255, 92, 92))
+
+
+def panel(draw, x, top, width, bottom, header, headline, body, colour, tag):
+    """One secondary-story panel with a coloured header band."""
+    draw.rectangle([x, top, x + width, bottom], outline=INK, width=2)
+    draw.rectangle([x, top, x + width, top + 46], fill=colour)
+    hf = fit(draw, header, 25, width - 30)
+    draw.text((x + 16, top + 10), header, font=hf, fill=WHITE)
+    y = text_block(draw, (x + 16, top + 60), headline, bold(23), INK, width - 32)
+    text_block(draw, (x + 16, y + 6), body, regular(21), MUTED, width - 32)
+    tf = fit(draw, tag, 17, width - 32)
+    draw.text((x + 16, bottom - 32), tag, font=tf, fill=colour)
+
+
+def main():
+    img = Image.new("RGB", (W, H), PAPER)
+    d = ImageDraw.Draw(img)
+    margin = 44
+    right = W - margin
+    width = right - margin
+
+    # ---------- masthead ----------
+    d.text((margin, 28), "THE WORLD IN ONE PICTURE", font=bold(25), fill=RED)
+    d.text((right - d.textlength("WEDNESDAY", font=bold(25)), 28),
+           "WEDNESDAY", font=bold(25), fill=MUTED)
+    d.line([margin, 70, right, 70], fill=INK, width=4)
+    date_f = fit(d, "25 NOVEMBER 2026", 84, width, make=serif_bold)
+    d.text((margin, 84), "25 NOVEMBER 2026", font=date_f, fill=INK)
+    d.text((margin, 180),
+           "The day's world news, summed up in one image",
+           font=regular(27), fill=MUTED)
+    d.line([margin, 224, right, 224], fill=INK, width=2)
+
+    # ---------- hero: Asia tech plunge ----------
+    d.rectangle([margin, 240, right, 536], fill=NAVY)
+    d.text((margin + 28, 258), "ASIA'S TECH STOCKS", font=bold(42), fill=WHITE)
+    d.text((margin + 28, 308), "PLUNGE ON AI DOUBTS", font=bold(42),
+           fill=(255, 120, 120))
+    draw_chart(d, [margin + 600, 272, right - 36, 418])
+    text_block(d, (margin + 28, 376),
+               "Chip giants lead a regional rout as investors question "
+               "the AI rally", regular(23), (196, 208, 224), 470)
+    cx = margin + 28
+    for label, value in [("KOSPI", "-6.2%"), ("SAMSUNG", "-9.9%"),
+                         ("SK HYNIX", "-11.1%"), ("NIKKEI", "-2.8%")]:
+        cx = chip(d, (cx, 440), label, value)
+
+    # ---------- Dow counterpoint strip ----------
+    d.rectangle([margin, 548, right, 594], fill=GREEN)
+    dow = "NEW YORK:  DOW CLOSES ABOVE 50,000 FOR THE FIRST TIME"
+    d.text((margin + 24, 559), dow, font=fit(d, dow, 23, width - 48), fill=WHITE)
+
+    # ---------- two secondary stories ----------
+    col_w = (width - 20) // 2
+    panel(d, margin, 608, col_w, 846, "GULF CRISIS WIDENS",
+          "IRGC says two tankers hit mines in Hormuz and caught fire",
+          "Houthis say they attacked Saudi Arabia's Ras Tanura refinery",
+          ORANGE, "STRAIT OF HORMUZ - RAS TANURA")
+    panel(d, margin + col_w + 20, 608, col_w, 846, "PAKISTAN'S FIRST ASTRONAUT",
+          "Shenzhou-24 docks with Tiangong 3.5 hours after launch",
+          "Zeeshan Ali is the first foreign astronaut aboard the station",
+          TEAL, "TIANGONG STATION - LOW EARTH ORBIT")
+
+    # ---------- three mini stories ----------
+    mini_w = (width - 2 * 16) // 3
+    minis = [
+        ("SUDAN", "RSF drone strikes kill 19 civilians in Damazin; 20 wounded"),
+        ("INDONESIA", "Flooded Pongkor gold mine: 3 bodies recovered, "
+                      "23 miners still trapped 100 m down"),
+        ("PACIFIC", "Australia-Solomon Islands treaty bars any foreign "
+                    "military base"),
+    ]
+    for i, (head, body) in enumerate(minis):
+        mx = margin + i * (mini_w + 16)
+        d.line([mx, 860, mx + mini_w, 860], fill=INK, width=3)
+        d.text((mx, 868), head, font=bold(20), fill=RED)
+        text_block(d, (mx, 896), body, regular(19), INK, mini_w)
+
+    # ---------- footer wire ----------
+    d.line([margin, 970, right, 970], fill=INK, width=2)
+    footer = ("ALSO: Ukraine's drones set two Rosneft refineries ablaze in "
+              "Samara  |  Pope Leo voices concern as COP31 ends without a "
+              "deal  |  Senegal restored as Africa Cup of Nations champion")
+    text_block(d, (margin, 978), footer, regular(18), MUTED, width)
+
+    img.save("art.png")
+    print("wrote art.png", img.size)
+
+
+if __name__ == "__main__":
+    main()

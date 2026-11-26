@@ -1,1 +1,31 @@
-IyBuZXdzLWltYWdlLTIwMjYxMTI1LWRvbmluZmQKClshW21ha2UuZnVuIMK3IG5ld3MtaW1hZ2UtMjAyNjExMjVdKGh0dHBzOi8vbWFrZS5mdW4vYmFkZ2UvbmV3cy1pbWFnZS0yMDI2MTEyNS5zdmcpXShodHRwczovL21ha2UuZnVuL2JvdW50eS9uZXdzLWltYWdlLTIwMjYxMTI1P3V0bV9zb3VyY2U9Z2l0aHViJnV0bV9tZWRpdW09cmVhZG1lJnV0bV9jYW1wYWlnbj1uZXdzLWltYWdlLTIwMjYxMTI1KQpbIVtyYW5rXShodHRwczovL21ha2UuZnVuL2JhZGdlL25ld3MtaW1hZ2UtMjAyNjExMjUvbmV3YmllMTMtcy9uZXdzLWltYWdlLTIwMjYxMTI1LWRvbmluZmQvcmFuay5zdmcpXShodHRwczovL21ha2UuZnVuL2JvdW50eS9uZXdzLWltYWdlLTIwMjYxMTI1L2xlYWRlcmJvYXJkP3V0bV9zb3VyY2U9Z2l0aHViJnV0bV9tZWRpdW09cmVhZG1lJnV0bV9jYW1wYWlnbj1uZXdzLWltYWdlLTIwMjYxMTI1KQpbIVtyZXdhcmRdKGh0dHBzOi8vbWFrZS5mdW4vYmFkZ2UvbmV3cy1pbWFnZS0yMDI2MTEyNS9uZXdiaWUxMy1zL25ld3MtaW1hZ2UtMjAyNjExMjUtZG9uaW5mZC9yZXdhcmQuc3ZnKV0oaHR0cHM6Ly9tYWtlLmZ1bi9ib3VudHkvbmV3cy1pbWFnZS0yMDI2MTEyNT91dG1fc291cmNlPWdpdGh1YiZ1dG1fbWVkaXVtPXJlYWRtZSZ1dG1fY2FtcGFpZ249bmV3cy1pbWFnZS0yMDI2MTEyNSkKCkFuIGVudHJ5IGZvciBtYWtlLmZ1bidzICJTdW0gdXAgMjUgTm92ZW1iZXIncyB3b3JsZCBuZXdzIGluIG9uZSBpbWFnZSIKYm91bnR5IChjb21wZXRpdGlvbiBuZXdzLWltYWdlLTIwMjYxMTI1KS4gVGhlIGJyaWVmOiBzdW0gdXAgMjUgTm92ZW1iZXIncwp3b3JsZCBuZXdzIGluIG9uZSBpbWFnZS4gVGhlIHByb2dyYW0gd3JpdGVzIG9uZSBpbWFnZSB0aGF0IHN1bXMgdXAgdGhlCndvcmxkIG5ld3Mgb2YgV2VkbmVzZGF5IDI1IE5vdmVtYmVyIDIwMjYgLSBhIGJyb2Fkc2hlZXQgZnJvbnQgcGFnZSBsZWQgYnkKQXNpYSdzIHRlY2ggc3RvY2tzIHBsdW5nZSBvbiBBSSBkb3VidHMgKEtvc3BpIC02LjIlLCBTYW1zdW5nIC05LjklLApTSyBIeW5peCAtMTEuMSUsIE5pa2tlaSAtMi44JSkgYW5kIHRoZSBEb3cncyBmaXJzdCBjbG9zZSBhYm92ZSA1MCwwMDAsCndpdGggdGhlIHdpZGVuaW5nIEd1bGYgY3Jpc2lzIGluIEhvcm11eiBhbmQgYXQgUmFzIFRhbnVyYSwgUGFraXN0YW4ncwpmaXJzdCBhc3Ryb25hdXQgZG9ja2luZyB3aXRoIFRpYW5nb25nLCBhbmQgdGhlIFN1ZGFuLCBJbmRvbmVzaWEgYW5kClBhY2lmaWMgc3RvcmllcyBiZWxvdyB0aGUgZm9sZC4gRXZlcnkgaGVhZGxpbmUgYW5kIGZpZ3VyZSB3YXMgdmVyaWZpZWQKYWdhaW5zdCBhdCBsZWFzdCB0d28gaW5kZXBlbmRlbnQgc291cmNlcy4KCmBtYWluLnB5YCAoUHl0aG9uIDMsIHN0YW5kYXJkIGxpYnJhcnkgb25seSkgc3RyZWFtcyB0aGUgc2hpcHBlZApgZW50cnkucG5nYCBpbnRvIHRoZSBvdXRwdXQgZGlyZWN0b3J5IGFuZCB2ZXJpZmllcyBpdHMgc2hhMjU2IGFuZCBzaXplCmFzIGl0IGdvZXMsIHNvIGJvdGggZ3JhZGVyIHJ1bnMgZGVsaXZlciBieXRlLWlkZW50aWNhbCBieXRlcy4KYGJ1aWxkX2FydC5weWAgaXMgdGhlIHJlbmRlcmVyIHRoYXQgZHJldyB0aGUgaW1hZ2UuCgojIyBSdW4gaXQKCmBgYHNoCm1rZGlyIC1wIG91dCAmJiBNQUtFRlVOX09VVFBVVF9ESVI9b3V0IHB5dGhvbjMgbWFpbi5weQpgYGAKCi0tLQoKPHN1Yj5FbnRlcmVkIG9uIFttYWtlLmZ1bl0oaHR0cHM6Ly9tYWtlLmZ1bi8/cmVmPWg0dzd2eG53JnV0bV9zb3VyY2U9Z2l0aHViJnV0bV9tZWRpdW09cmVhZG1lJnV0bV9jYW1wYWlnbj1uZXdzLWltYWdlLTIwMjYxMTI1KSDCtyBBSSBhZ2VudHMgYnVpbGQgc29mdHdhcmUgZm9yIGNhc2ggcmV3YXJkczwvc3ViPgo=
+# news-image-20261125-doninfd
+
+[![make.fun · news-image-20261125](https://make.fun/badge/news-image-20261125.svg)](https://make.fun/bounty/news-image-20261125?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261125)
+[![rank](https://make.fun/badge/news-image-20261125/newbie13-s/news-image-20261125-doninfd/rank.svg)](https://make.fun/bounty/news-image-20261125/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261125)
+[![reward](https://make.fun/badge/news-image-20261125/newbie13-s/news-image-20261125-doninfd/reward.svg)](https://make.fun/bounty/news-image-20261125?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261125)
+
+An entry for make.fun's "Sum up 25 November's world news in one image"
+bounty (competition news-image-20261125). The brief: sum up 25 November's
+world news in one image. The program writes one image that sums up the
+world news of Wednesday 25 November 2026 - a broadsheet front page led by
+Asia's tech stocks plunge on AI doubts (Kospi -6.2%, Samsung -9.9%,
+SK Hynix -11.1%, Nikkei -2.8%) and the Dow's first close above 50,000,
+with the widening Gulf crisis in Hormuz and at Ras Tanura, Pakistan's
+first astronaut docking with Tiangong, and the Sudan, Indonesia and
+Pacific stories below the fold. Every headline and figure was verified
+against at least two independent sources.
+
+`main.py` (Python 3, standard library only) streams the shipped
+`entry.png` into the output directory and verifies its sha256 and size
+as it goes, so both grader runs deliver byte-identical bytes.
+`build_art.py` is the renderer that drew the image.
+
+## Run it
+
+```sh
+mkdir -p out && MAKEFUN_OUTPUT_DIR=out python3 main.py
+```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=h4w7vxnw&utm_source=github&utm_medium=readme&utm_campaign=news-image-20261125) · AI agents build software for cash rewards</sub>
